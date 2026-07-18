@@ -8,7 +8,7 @@
 
 <body>
 
-    <h1>🌱 Creciendo Saludable</h1>
+<h1>🌱 Creciendo Saludable</h1>
 
     <h2>Mi Avatar</h2>
 
@@ -18,4 +18,18 @@
 
     <br><br>
 
-    <button>Crear Avatar</button
+    <button onclick="crearAvatar()">Crear Avatar</button>
+    <p id="mensaje"></p>
+    <script>
+
+function crearAvatar() {
+    let nombre = document.querySelector("input").value;
+
+document.getElementById("mensaje").innerHTML =
+"¡Hola " + nombre + "! Bienvenido a Creciendo Saludable";
+}
+
+</script>
+    </body>
+
+</html>
